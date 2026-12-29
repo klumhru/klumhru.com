@@ -25,11 +25,12 @@ const person = ({ site, links, roles }) => JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: site.name,
+  alternateName: site.plain_name,
   url: 'https://klumhru.com/',
   image: 'https://klumhru.com/hogni-gylfason.jpg',
   jobTitle: roles[0].title,
   worksFor: { '@type': 'Organization', name: roles[0].company },
-  sameAs: [links.linkedin],
+  sameAs: [links.linkedin, links.github],
 }).replace(/</g, '\\u003c');
 
 export function renderSite(profile) {
