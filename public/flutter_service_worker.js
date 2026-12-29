@@ -1,4 +1,4 @@
-// The previous Flutter site installed a service worker at this URL that caches
+// An earlier version of this site installed a service worker at this URL that caches
 // the old pages. This one replaces it: it clears those caches, removes itself
 // and reloads open tabs. Keep it until returning visitors have picked it up.
 self.addEventListener('install', () => self.skipWaiting())
