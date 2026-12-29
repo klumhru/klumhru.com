@@ -152,10 +152,10 @@ languages: English, Icelandic and Swedish, all native or bilingual
 # The rest of the page at klumhru.com, in the order it appears.
 site:
   name: Högni Gylfason
-  # How people without an Icelandic keyboard type the name, for search engines.
+  # The spelling without accents, only in the structured data for search engines. It is not shown on the page.
   plain_name: Hogni Gylfason
-  title: Högni (Hogni) Gylfason, technical director in games and applied AI
-  description: Högni Gylfason (also written Hogni Gylfason) is a technical director in games, specialising in online systems, cloud infrastructure and applied AI.
+  title: Högni Gylfason, technical director in games and applied AI
+  description: Högni Gylfason is a technical director in games, specialising in online systems, cloud infrastructure and applied AI.
   preview_description: Online systems, cloud infrastructure and applied AI for games.
   intro: I'm a technical director in games. I've worked in software for more than {software_years} years, including {games_years} in online games, and I specialise in the systems behind them.
   now:
