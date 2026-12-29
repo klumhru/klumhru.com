@@ -1,0 +1,281 @@
+# The source of truth for klumhru.com, the CV and LinkedIn.
+#
+# After a change, run `npm run build`: it writes public/index.html and the CV PDF.
+# LinkedIn is updated by hand from the `linkedin` entries.
+#
+# This repository is public, and so is its history. Add only what can be published.
+
+# Numbers that more than one text uses. Write {software_years} and so on in the wording below.
+facts:
+  software_years: 25
+  games_years: 10
+  project_staff: 300
+  weekly_reviews: 1,200
+  weekly_lookups: 6,000
+  weekly_tickets: 100
+
+links:
+  site: https://klumhru.com/
+  linkedin: https://www.linkedin.com/in/hognigylfason/
+
+# Newest first. `site` is the line under the employer on the page (the title is used without one),
+# `cv` is the bullets in the CV and `linkedin` is the description there. Dates are a year or
+# year-month; no `end` means the current role. The page and CV show years unless `cv_months` is set.
+roles:
+  - company: Scopely
+    title: Senior Technical Director
+    city: Barcelona
+    start: 2024-07
+    cv:
+      - Lead the introduction of applied AI across the product development lifecycle, and AI education across disciplines, on a project with more than {project_staff} staff.
+      - Created a secure agent platform for the project’s AI workloads, built with AI agents.
+      - "Opened the platform to non-engineers: product managers, game designers and others submit fixes that are implemented and deployed."
+      - Its AI code reviewer performs {weekly_reviews}+ reviews a week, and its knowledge service answers {weekly_lookups}+ lookups a week.
+      - Its chat assistant handles hundreds of conversations a week, which can become tickets, documentation or code changes.
+      - Built a software factory that turns {weekly_tickets}+ tickets a week into new features and bug fixes, including backlog work.
+      - Work regularly with SVP, VP and C-level leadership to align on AI adoption.
+    linkedin: |-
+      Leading the introduction of applied AI across the product development lifecycle, and AI education across disciplines, on a project with more than {project_staff} staff. Working regularly with SVP, VP and C-level leadership to align on AI adoption.
+
+      - Created a secure agent platform that runs the project's AI workloads, built with a team of AI agents.
+      - Opened the platform to non-engineers: product managers, game designers and others submit fixes that are implemented and deployed.
+      - Its AI code reviewer performs {weekly_reviews}+ reviews a week, and its knowledge service answers {weekly_lookups}+ lookups a week.
+      - Its chat assistant handles hundreds of conversations a week, which can become tickets, documentation or code changes.
+      - Built a software factory that turns {weekly_tickets}+ tickets a week into new features and bug fixes, including backlog work.
+
+  - company: Behaviour Interactive
+    title: Senior Technical Director
+    city: Montreal
+    start: 2021-05
+    end: 2024-06
+    cv:
+      - Technical Director in charge of mobile projects, including Jurassic World Primal Ops.
+      - "Early development of Monopoly: Star Wars Heroes vs. Villains (Ubisoft, 2026)."
+      - Advised other teams on Unreal multiplayer, live services and the Exterminauts backend.
+    linkedin: |-
+      Technical Director in charge of mobile projects, developed in full for external publishers. Advised Behaviour studios on live-service architecture and Unreal multiplayer integration, and the Exterminauts team on its backend.
+
+  - company: Ubisoft
+    title: Online Programmer
+    city: Winnipeg
+    start: 2020-11
+    end: 2021-02
+    cv_months: true
+    site: Online Programmer, backend research and development for complex systems, including voxel backends
+    cv:
+      - Backend research and development for complex systems, including voxel backends.
+    linkedin: |-
+      Backend research and development for complex systems, including voxel backends.
+
+  - company: Novaquark
+    title: Chief Technology Officer
+    city: Montreal
+    start: 2019-11
+    end: 2020-09
+    site: Chief Technology Officer, Dual Universe
+    cv:
+      - Owned the architectural direction of Dual Universe, a persistent single-shard MMO.
+      - Set development and deployment strategy for backend, servers and live operations.
+    linkedin: |-
+      Owned architectural direction for a single-shard MMO (Dual Universe) with persistent world simulation. Defined development and deployment strategy across backend services, server architecture, and live operations.
+
+  - company: CCP Games
+    title: Technical Director
+    city: Reykjavík
+    start: 2018-01
+    end: 2019-11
+    site: Technical Director, previously Senior Software Engineer
+    cv:
+      - Led DevOps and the move to games-as-a-service in the cloud across CCP’s games.
+      - "Contributed to multiplayer architecture and live-service integration on EVE: Valkyrie, Sparc and Project Nova, alongside the EVE Online backend."
+      - "Helped build Sparc’s cloud infrastructure from nothing: Unreal dedicated servers on Kubernetes with custom plugins, designed to keep running costs low."
+    linkedin: |-
+      Led DevOps and Games-as-a-Service cloud transformation across CCP's product line. Beyond EVE Online's custom client/server stack, contributed across CCP's Unreal portfolio (EVE: Valkyrie, Sparc, Project Nova) on multiplayer architecture and live-service integration.
+
+  - company: CCP Games
+    title: Senior Software Engineer
+    city: Reykjavík
+    start: 2016-06
+    end: 2018-01
+    cv:
+      - Coordinated deployment strategy and cloud infrastructure across CCP’s products.
+      - "Supported online infrastructure for EVE: Valkyrie, a PlayStation VR launch title."
+    linkedin: |-
+      Coordinated deployment strategies and cloud infrastructure across CCP's product lineup.
+
+  - company: Kolibri
+    title: Senior Developer
+    city: Reykjavík
+    start: 2014-04
+    end: 2016-05
+    cv:
+      - Built digital business systems and advised large enterprises on infrastructure.
+    linkedin: |-
+      Designed and built architecture for digital business, and advised large enterprises planning their digital infrastructure. In the company's Tech Vision role, explored and tested new methods and shared them with colleagues.
+
+# In the CV and on LinkedIn, but not on the page.
+earlier_roles:
+  - company: VIS Insurance
+    title: Software Specialist
+    start: 2009-11
+    end: 2014-03
+    cv: system integration
+    linkedin: |-
+      System integration specialist. Integration of KPI event stream systems with AS400, Exchange Server and more.
+
+  - company: mbl.is
+    title: Programmer
+    start: 2009-11
+    end: 2009-12
+    cv: data-driven applications in Python and Django
+    linkedin: |-
+      Data driven application programming (Python/Django)
+
+  - company: Atomstodin
+    title: Head of Development
+    start: 2005
+    end: 2009
+    cv: strategy and architecture for a CMS
+    linkedin: |-
+      CMS core system development, system integration, responsible for development strategy and system architecture.
+
+education:
+  school: Menntaskólinn við Hamrahlíð
+  city: Reykjavík
+  subject: Psychology
+  start: 1991
+  end: 1996
+
+languages: English, Icelandic and Swedish, all native or bilingual
+
+# The rest of the page at klumhru.com, in the order it appears.
+site:
+  name: Högni Gylfason
+  title: Högni Gylfason, technical director in games
+  description: Högni Gylfason is a technical director in games, specialising in online systems, cloud infrastructure and applied AI.
+  preview_description: Online systems, cloud infrastructure and applied AI for games.
+  intro: I'm a technical director in games. I've worked in software for more than {software_years} years, including {games_years} in online games, and I specialise in the systems behind them.
+  now:
+    - I'm Senior Technical Director at Scopely in Barcelona, where I lead the introduction of applied AI on a large project.
+    - I've been making small games since I was about 11, starting on an early Macintosh. In 2003 I built my own engine, using Ogre3D and Havok among others. In my own time I still build games, and I also coach junior developers, design custom LEGO sets and build autonomous R/C aircraft.
+  work:
+    - heading: An AI agent platform for a project of more than {project_staff} people at Scopely
+      text:
+        - I created a secure platform that runs the project's AI workloads, and built it with a team of AI agents. Every week its code reviewer performs more than {weekly_reviews} reviews, its knowledge service answers more than {weekly_lookups} lookups, and its chat assistant handles hundreds of conversations, which can become tickets, documentation or code changes.
+        - "I also built a software factory that turns more than {weekly_tickets} tickets a week into new features and bug fixes, including backlog work. The platform is open to people who aren't engineers: product managers, game designers and others submit fixes to it, which are implemented and deployed."
+        - I lead AI education across the project's disciplines, and work regularly with SVP, VP and C-level leadership to align on AI adoption.
+    - heading: The EVE Online backend and cloud services at CCP Games
+      text:
+        - I worked on the backend of EVE Online, and led DevOps and the move to cloud services across the studio's games. For Sparc, I helped build the cloud infrastructure from nothing, running Unreal dedicated servers on Kubernetes.
+    - heading: Mobile and licensed games at Behaviour Interactive
+      text:
+        - "I was the technical director in charge of mobile projects, including Jurassic World Primal Ops. I also worked on the early development of Monopoly: Star Wars Heroes vs. Villains, which Ubisoft published in 2026."
+  services:
+    - heading: Set technical direction
+      text: I've been a technical director or CTO at four game studios, choosing the technology and leading the people who build with it.
+    - heading: Build online infrastructure
+      text: Networking, services and cloud platforms for large online games, using Go, C++, C# and Python on AWS, Google Cloud and Kubernetes.
+    - heading: Mentor developers
+      text: I coach junior developers and take part in seminars and workshops.
+  closing: Making something that has to stay online? Let's talk.
+
+# The rest of the CV.
+cv:
+  name: Hogni Gylfason
+  headline: Senior Technical Director · Applied AI · Online multiplayer and live-service architecture
+  location: Barcelona, Spain
+  profile: Technical director with more than {software_years} years in software, including {games_years} in online games, specialising in multiplayer and live services. Currently leading the introduction of applied AI across product development on a major project at Scopely. Previously CTO at Novaquark and Technical Director at CCP Games. Builds teams that own their outcomes, hires for senior judgment over headcount, and treats operational readiness as the definition of done.
+  skills:
+    - area: Applied AI
+      detail: agent platforms, agentic workflows, MCP and AI education
+    - area: Online architecture
+      detail: server authority, replication, MMO and dedicated servers
+    - area: Live services
+      detail: deployment safety, observability, live operations and DevOps
+    - area: Engines
+      detail: Unreal, Unity and custom engines
+    - area: Cloud and code
+      detail: AWS, Google Cloud, Kubernetes, Docker, Terraform, Python, C#, C++, Go, SQL
+
+# The rest of the LinkedIn profile. A few entries exist only on LinkedIn.
+linkedin:
+  headline: Senior Technical Director, Scopely · Applied AI in Production, Product, and Engineering · Online Multiplayer & Live-Ops Architecture · ex-CCP, Behaviour, Novaquark
+  about: |-
+    Senior Technical Director at Scopely, currently leading the introduction of applied AI across the product development lifecycle on a major project, working regularly with SVP, VP and C-level leadership. More than {software_years} years in software, including {games_years} in online games.
+
+    Engine-agnostic by experience: Unreal across CCP's multiplayer portfolio (EVE: Valkyrie, Sparc, Project Nova) alongside EVE Online's custom client/server stack, Unreal Live Service consulting at Behaviour, Unity in mobile production, and engines written from scratch. Comfortable making the architectural calls that decide whether a live service scales gracefully: server authority, replication discipline, deployment safety, and observability as first-class concerns.
+
+    Earlier roles include Technical Director on mobile full-project outsource development at Behaviour Interactive, CTO at Novaquark architecting a single-shard MMO, and Technical Director at CCP leading DevOps and Games-as-a-Service cloud transformation across the product line.
+
+    I build teams that own their outcomes, hire for senior judgment over headcount, and treat operational readiness as the definition of done.
+  projects:
+    - name: "Monopoly: Star Wars Heroes vs. Villains"
+      company: Behaviour Interactive
+      start: 2023-11
+      end: 2024-06
+      text: Early development of a game set in an iconic IP, released by Ubisoft in 2026.
+    - name: Jurassic World Primal Ops
+      company: Behaviour Interactive
+      start: 2021-05
+      end: 2022-09
+      text: Technical Director for a mobile top-down action game set in one of the largest IPs in media.
+    - name: Dual Universe
+      company: Novaquark
+      start: 2019-11
+      end: 2020-09
+      text: As CTO of Novaquark I faced a number of awesome challenges creating one of the most ambitious online games of recent years.
+    - name: Sparc
+      company: CCP Games
+      start: 2017-07
+      end: 2019-06
+      text: An ambitious VR game, this title with a limited budget needed a highly efficient online architecture. Helped create a 0-100 cloud infrastructure of Unreal dedicated servers, based on K8s and custom made plugins, helping to minimize operational costs over the title's lifetime.
+    - name: EVE Valkyrie
+      company: CCP Games
+      start: 2016-05
+      end: 2017-09
+      text: Supporting the online infrastructure of a launch title of PSVR, with full matchmaking capabilities.
+    - name: Boost-python-bullet
+      company: Island Games (Hobby)
+      start: 2013-10
+      end: 2014-11
+      text: Low level Python wrapper for the Bullet Physics library, using Boost.Python. https://github.com/Klumhru/boost-python-bullet
+  skills:
+    - Prompt Engineering
+    - Large Language Models (LLM)
+    - AI Strategy
+    - Generative AI
+    - AI Agents
+    - AI Pair Programming / AI-Assisted Programming
+    - Model Context Protocol (MCP)
+    - Applied AI
+    - Live Operations
+    - MMO Architecture
+    - Game Development
+    - Unity
+    - Unreal Engine
+    - Team Building
+    - System Architecture
+    - Cloud-Native Architecture
+    - Development Strategy
+    - Online Architecture
+    - Network Design
+    - Technical Direction
+    - Technical Architecture
+    - Google Cloud Platform (GCP)
+    - Terraform
+    - Amazon Web Services (AWS)
+    - Technology Management
+    - Go
+    - Docker
+    - Kubernetes
+    - Python
+    - "C#"
+    - C++
+    - SQL
+    - PostgreSQL
+    - Linux
+    - Agile Methodologies
+    - Software Development
+  courses:
+    - Advanced puppet administration (VIS Insurance)
+    - Introduction to Android development (VIS Insurance)

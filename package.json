@@ -1,0 +1,17 @@
+{
+  "name": "klumhru.com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@fontsource/schibsted-grotesk": "^6.0.1",
+    "pdfjs-dist": "^6.5.438",
+    "yaml": "^2.9.1"
+  }
+}
