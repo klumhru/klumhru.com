@@ -17,6 +17,7 @@ facts:
 links:
   site: https://klumhru.com/
   linkedin: https://www.linkedin.com/in/hognigylfason/
+  github: https://github.com/klumhru
 
 # Newest first. `site` is the line under the employer on the page (the title is used without one),
 # `cv` is the bullets in the CV and `linkedin` is the description there. Dates are a year or
@@ -151,8 +152,10 @@ languages: English, Icelandic and Swedish, all native or bilingual
 # The rest of the page at klumhru.com, in the order it appears.
 site:
   name: Högni Gylfason
-  title: Högni Gylfason, technical director in games
-  description: Högni Gylfason is a technical director in games, specialising in online systems, cloud infrastructure and applied AI.
+  # How people without an Icelandic keyboard type the name, for search engines.
+  plain_name: Hogni Gylfason
+  title: Högni (Hogni) Gylfason, technical director in games and applied AI
+  description: Högni Gylfason (also written Hogni Gylfason) is a technical director in games, specialising in online systems, cloud infrastructure and applied AI.
   preview_description: Online systems, cloud infrastructure and applied AI for games.
   intro: I'm a technical director in games. I've worked in software for more than {software_years} years, including {games_years} in online games, and I specialise in the systems behind them.
   now:
