@@ -235,11 +235,15 @@ linkedin:
       end: 2017-09
       text: Supporting the online infrastructure of a launch title of PSVR, with full matchmaking capabilities.
     - name: Boost-python-bullet
-      company: Island Games (Hobby)
       start: 2013-10
       end: 2014-11
       text: Low level Python wrapper for the Bullet Physics library, using Boost.Python. https://github.com/Klumhru/boost-python-bullet
   skills:
+    - Applied AI
+    - Technical Direction
+    - Online Architecture
+    - MMO Architecture
+    - Live Operations
     - Prompt Engineering
     - Large Language Models (LLM)
     - AI Strategy
@@ -247,9 +251,6 @@ linkedin:
     - AI Agents
     - AI Pair Programming / AI-Assisted Programming
     - Model Context Protocol (MCP)
-    - Applied AI
-    - Live Operations
-    - MMO Architecture
     - Game Development
     - Unity
     - Unreal Engine
@@ -257,9 +258,7 @@ linkedin:
     - System Architecture
     - Cloud-Native Architecture
     - Development Strategy
-    - Online Architecture
     - Network Design
-    - Technical Direction
     - Technical Architecture
     - Google Cloud Platform (GCP)
     - Terraform
@@ -270,12 +269,12 @@ linkedin:
     - Kubernetes
     - Python
     - "C#"
-    - C++
-    - SQL
-    - PostgreSQL
     - Linux
-    - Agile Methodologies
+    - SQL
+    - C++
     - Software Development
+    - PostgreSQL
+    - Agile Methodologies
   courses:
     - Advanced puppet administration (VIS Insurance)
     - Introduction to Android development (VIS Insurance)
